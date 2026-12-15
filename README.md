@@ -45,9 +45,3 @@ Extracted meaningful insights from patient health data through statistical analy
 ## 👨‍💻 Author
 
 **Tejas Dubal**
-
----
-
-⭐ If you find this project useful, don't forget to give it a star!
-
-*Disclaimer: This project is developed for educational and data analysis purposes only. It is not intended for medical diagnosis.*
