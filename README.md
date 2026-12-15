@@ -25,6 +25,13 @@ This project focuses on Exploratory Data Analysis (EDA) of heart disease patient
 - Correlation Analysis
 - Data Visualization
 
+📁 Project Structure
+
+Heart-Disease-Analysis-EDA/
+├── heart.csv
+├── Heart_Disease_EDA.ipynb
+└── README.md
+
 ## 💡 Project Outcome
 Extracted meaningful insights from patient health data through statistical analysis and visualizations to better understand patterns associated with heart disease.
 
